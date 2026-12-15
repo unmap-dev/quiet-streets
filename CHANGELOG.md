@@ -1,5 +1,14 @@
 # @unmap/app-quiet-streets
 
+## 0.1.8
+
+### Patch Changes
+
+- Updated dependencies [325850b]
+  - @unmap/sdk@0.40.1
+  - @unmap/maps@0.40.1
+  - @unmap/geocoding@0.40.1
+
 ## 0.1.7
 
 ### Patch Changes
